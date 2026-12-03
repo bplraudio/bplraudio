@@ -4,7 +4,7 @@
   <img src="https://raw.githubusercontent.com/bplraudio/bplraudio/main/assets/header.svg" width="100%" alt="Bipolar Audio">
 </a>
 
-**Independent audio software, sound design & creative technology.**
+**Making things that sound good and look good.**
 
 <sub>SOUND DESIGN &nbsp; / &nbsp; AUDIO DSP &nbsp; / &nbsp; VISUAL DESIGN</sub>
 
@@ -65,9 +65,9 @@ Independent audio effects and experimental processing tools for music production
 
 ## About
 
-Bipolar Audio is an independent creative studio exploring the intersection of sound, design and technology.
+A collection of things I've built out of my passion for sound, design and technology.
 
-Projects range from dedicated audio applications and virtual effects to experimental tools and open-source software.
+Audio plugins, creative tools, open-source software and whatever else sparks my curiosity.
 
 ---
 
