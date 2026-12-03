@@ -1,105 +1,73 @@
 <div align="center">
 
-# B I P O L A R &nbsp; A U D I O
+<a href="https://bipolaraudio.com">
+  <img src="https://raw.githubusercontent.com/bplraudio/bplraudio/main/assets/header.svg" width="100%" alt="Bipolar Audio">
+</a>
 
-`INDEPENDENT CREATIVE SOFTWARE`
+**Independent audio software, sound design & creative technology.**
 
-Sound Design &nbsp; / &nbsp; Audio Software &nbsp; / &nbsp; Visual Design
+<sub>SOUND DESIGN &nbsp; / &nbsp; AUDIO DSP &nbsp; / &nbsp; VISUAL DESIGN</sub>
 
-[ W E B S I T E ](https://bipolaraudio.com)
+[**bipolaraudio.com**](https://bipolaraudio.com)
 
 </div>
 
-<br>
+---
 
-## 01 / OVERVIEW
-
-**Bipolar Audio (BPLR)** is an independent creative studio
-working at the intersection of sound, design and technology.
-
-The focus is on creating distinctive audio software, virtual
-effects, experimental applications and thoughtfully designed
-digital experiences.
-
-Driven by curiosity, experimentation and a passion for sound.
-
-<br>
-
-## 02 / SELECTED PROJECTS
+## Selected projects
 
 <table>
 <tr>
-<td width="180">
-
-**AETHERIA**
-
-`OPEN SOURCE`
-
+<td width="35%" align="center" valign="middle">
+<img src="https://raw.githubusercontent.com/bplraudio/bplraudio/main/assets/aetheria.svg" width="240" alt="Aetheria">
 </td>
-<td>
+<td width="65%" valign="middle">
 
-An immersive ambient soundscape extension for Caelestia Shell.
-Designed to bring atmospheric environments and customizable
-soundscapes directly into the Linux desktop.
+### Aetheria
+
+`OPEN SOURCE` `LINUX`
+
+Atmospheric environments and customizable ambient soundscapes integrated into Caelestia Shell.
 
 </td>
 </tr>
-<tr>
-<td>
 
-**TRIGGERPAD**
+<tr>
+<td width="35%" align="center" valign="middle">
+<img src="https://raw.githubusercontent.com/bplraudio/bplraudio/main/assets/triggerpad.svg" width="240" alt="Triggerpad">
+</td>
+<td width="65%" valign="middle">
+
+### Triggerpad
 
 `AUDIO SOFTWARE`
 
-</td>
-<td>
-
-A creative audio triggering and sample playback application,
-designed around simplicity, accessibility and intuitive interaction.
+Creative audio sound pad sample playback, and AI voice changer designed for intuitive interaction.
 
 </td>
 </tr>
+
 <tr>
-<td>
-
-**VST PLUGINS**
-
-`AUDIO PROCESSING`
-
+<td width="35%" align="center" valign="middle">
+<img src="https://raw.githubusercontent.com/bplraudio/bplraudio/main/assets/vst.svg" width="240" alt="VST Projects">
 </td>
-<td>
+<td width="65%" valign="middle">
 
-Independent audio effects and experimental sound processing
-tools for music production and creative sound design.
+### VST Projects
+
+`DIGITAL SIGNAL PROCESSING`
+
+Independent audio effects and experimental processing tools for music production and sound design.
 
 </td>
 </tr>
 </table>
 
-<br>
+## About
 
-## 03 / DISCIPLINES
+Bipolar Audio is an independent creative studio exploring the intersection of sound, design and technology.
 
-    AUDIO SOFTWARE          SOUND DESIGN
-    DIGITAL SIGNAL          MUSIC PRODUCTION
-    PROCESSING              VISUAL IDENTITY
-    VST DEVELOPMENT         INTERFACE DESIGN
-    EXPERIMENTAL TOOLS      CREATIVE TECHNOLOGY
-
-<br>
-
-## 04 / PHILOSOPHY
-
-Software should have character.
-
-Functionality, aesthetics and usability are equally important.
-Every project is an opportunity to explore new ideas, challenge
-conventions and create something genuinely useful.
-
-Selected projects are released as open-source software,
-while others remain independently distributed.
-
-<br>
+Projects range from dedicated audio applications and virtual effects to experimental tools and open-source software.
 
 ---
 
@@ -109,8 +77,6 @@ while others remain independently distributed.
 
 <sub>INDEPENDENT BY DESIGN.</sub>
 
-<br>
-
-<sub><a href="https://bipolaraudio.com">bipolaraudio.com</a></sub>
+<a href="https://bipolaraudio.com">bipolaraudio.com</a>
 
 </div>
