@@ -75,8 +75,4 @@ Audio plugins, creative tools, open-source software and whatever else sparks my 
 
 **BPLR / AUDIO**
 
-<sub>INDEPENDENT BY DESIGN.</sub>
-
-<a href="https://bipolaraudio.com">bipolaraudio.com</a>
-
 </div>
